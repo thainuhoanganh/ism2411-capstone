@@ -1,7 +1,7 @@
 '''
 ISM2411 Capstone — IT Help Desk Tickets Analysis
 Author: Nu Hoang Anh Thai
-Date: 
+Date: 12/6/2026
 
 M13 Data Quality Inspection:
 1. Column names contain spaces and uppercase letters (e.g., 'Ticket ID', 'Opened Date')
@@ -13,9 +13,13 @@ M13 Data Quality Inspection:
 7. 'resolution_hours' contains an impossible placeholder value of 9999.0
 
 Business Questions:
-1.
-2.
-3.
+1.What unusual trend occurred during the fall months, and which ticket category drove this spike?
+
+2. Which priority levels, ticket categories, and client segments generate the highest rate of negative SLA credits
+that may indicate potential exploitation of high-priority designations and what corrective measures can the organization take?
+
+3. If a ticket is given a higher priority level, does this actually result in faster resolution times and greater customer satisfaction?
+
 
 AI Disclosure:
 Used Gemini to look up pandas data cleaning syntax, matplotlib/seaborn charting syntax, and verify code structure; all business questions, data interpretations, and recommendations are my own
