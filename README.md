@@ -1,5 +1,5 @@
 #  IT Help Desk Tickets Analysis — ISM2411 Capstone
-Video Walkthrough: https://youtu.be/ES33fVqWggs?is=H2y3KbSNFSMHOiHS
+Video Walkthrough: [Watch on YouTube](https://youtu.be/ES33fVqWggs?is=L2B8EHlzkxkW7s7C)
 
 ## Project Overview
 This project analyzes 5,000 support tickets from an IT services company (`capstone_it_helpdesk.csv`) to identify seasonal workload spikes, financial losses from missed Service Level Agreement (SLA) deadlines, and the relationship between ticket priority, resolution speed, and customer satisfaction.
@@ -45,3 +45,7 @@ Question: If a ticket is given a higher priority level, does this actually resul
 3. Run the analysis script from the project root:
    ```bash
    python3 capstone_anh.py
+   ```
+
+## AI Disclosure
+I used Gemini to verify English pronunciation, improve the conciseness and grammar of my video presentation script, and review my README structure against the capstone rubric. All data cleaning, Python programming, statistical analysis, and visualizations were written and verified independently by me.
